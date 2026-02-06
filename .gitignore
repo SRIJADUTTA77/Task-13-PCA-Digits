@@ -1,0 +1,38 @@
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.ipynb_checkpoints/
+
+# ===== Virtual environments =====
+venv/
+env/
+.venv/
+
+# ===== VS Code =====
+.vscode/
+.history/
+
+# ===== Jupyter =====
+*.ipynb
+
+# ===== Data (optional / large files) =====
+dataset/
+*.csv
+*.zip
+
+# ===== Model / binary artifacts =====
+*.pkl
+*.joblib
+models/
+
+# ===== Outputs (plots/images) =====
+outputs/
+*.png
+*.jpg
+*.jpeg
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
