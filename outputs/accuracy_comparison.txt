@@ -1,0 +1,2 @@
+Accuracy (Original): 0.9722222222222222
+Accuracy (After PCA - 30 components): 0.9611111111111111
